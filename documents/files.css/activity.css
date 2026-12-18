@@ -62,16 +62,13 @@ h1{
   justify-content: space-evenly;
   padding: 15px;
   background: rgba(255,255,255, 0.2);
-  border-radius: 5px;
+  border-top: 5px solid #34495E;
   color: black;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);  
+  /*box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2); */
   background: rgba(255,255,255, 0.3);
-  border: 5px solid rgba(255,255,255, 1.0);
-  border-radius: 50px;
   margin: 0 auto;
   width: 95%;
 }
-
 .tab-content.active {
   display: block;
   justify-content: space-evenly;

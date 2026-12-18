@@ -21,20 +21,26 @@
 .grass-card2{
     background: rgba(255,255,255, 0.3);
     border-top-left-radius: 0px;
-    border-top-right-radius: 10000px;
+    border-top-right-radius: 165px;
     border-bottom-left-radius: 0px;
-    border-bottom-right-radius: 10000px;
+    border-bottom-right-radius: 165px;
     border: 1px solid rgba(255,255,255, 0.3);
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
     text-align: hidden;
-    width: 450px;
-    padding: 30px;
+    width: 700px;
+    padding: 5px;
     margin: 0 auto 110px 60px;
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     color: black;
 }
-
+.grass-card2 h3{
+    margin-right: 30px;
+}
+.grass-card2 h2{
+    margin-bottom: 3px;
+    margin-top: 3px;
+}
 .grass-card3{
      background: rgba(255,255,255, 0.3);
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);

@@ -50,7 +50,9 @@ h3{
   border-radius: 5px;
   color: black;
 }
-
+.container{
+  display: flex;
+}
 .tab-content.active {
   display: block;
 }
